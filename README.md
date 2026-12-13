@@ -64,7 +64,12 @@ The full schedule is in [project-docs/gantt-chart.xlsx](project-docs/gantt-chart
    (roles: `user`, `it_staff`, `admin`)
 
 ## My role
-[Describe what YOU built – e.g. database design, PHP backend, ticket workflow, UI, testing. Mention the team size and your teammates if you like.]
+I was the Project Manager and also worked as System Analyst, Database Designer and GUI Developer.
+
+Project management: planned the project, created the work breakdown structure and the Gantt schedule, and coordinated the team across the 7 phases.
+System analysis: gathered requirements and defined the user roles and use cases (User, IT Staff, Admin).
+Database design: designed the ER diagram and built the MySQL database (5 tables, 2 reporting views, foreign keys).
+GUI development: built the interface using PHP, Bootstrap 4 and the AdminLTE template.
 
 ## Credits
 UI template: [AdminLTE](https://adminlte.io) (MIT License).
