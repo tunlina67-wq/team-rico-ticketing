@@ -69,3 +69,8 @@ TODO
 test.html
 ad.js
 /.cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
