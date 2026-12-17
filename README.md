@@ -3,7 +3,7 @@
 A web-based IT helpdesk where users submit support tickets, IT staff resolve them, and admins manage the whole system.
 Built with **PHP, MySQL, Bootstrap 4 and the AdminLTE 3 template** as a team project.
 
-> Replace the text in [brackets] with your own details.
+
 
 ## Features
 - Registration, login, logout and password reset
@@ -62,6 +62,16 @@ The full schedule is in [project-docs/gantt-chart.xlsx](project-docs/gantt-chart
 5. To make yourself staff or admin, run in phpMyAdmin (SQL tab):
    `UPDATE users SET role='admin' WHERE email='you@example.com';`
    (roles: `user`, `it_staff`, `admin`)
+
+## Screenshots
+
+| Home page | Main dashboard |
+|---|---|
+| ![Home page](homepage.png) | ![Main dashboard](maindashboard.png) |
+
+| Tickets | Ticket report |
+|---|---|
+| ![Tickets](tickets.png) | ![Ticket report](ticketreport.png) |
 
 ## My role
 I was the Project Manager and also worked as System Analyst, Database Designer and GUI Developer.
